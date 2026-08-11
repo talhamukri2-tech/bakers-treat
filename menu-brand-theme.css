@@ -1,0 +1,14 @@
+:root{--plum:#88c8d3;--dark:#4f929e;--pink:#e78fab;--cream:#edfafd;--paper:#fff;--gold:#efabc0;--muted:#6f9299}
+body{background:#f3fbfd;color:#3d737d}.menu-nav{background:#fff;border-bottom:1px solid #c9edf2}.menu-logo img{width:88px;height:70px}.menu-order{background:linear-gradient(135deg,#ef9db6,#d97999)}
+.menu-hero:after{background:linear-gradient(90deg,#4a8a96d9,#76b8c299 65%,#bfe8ee38)}.kicker{color:#f7bad0}.menu-tabs{background:#91cdd7}.menu-tabs a{border-color:#ffffffa8}.menu-tabs a.active,.menu-tabs a:hover{background:#fff;color:#4f929e}
+.menu-heading h2,.menu-group h3,.menu-item h4{color:#4f929e}.menu-group{background:#fff;border-top-color:#e78fab;box-shadow:0 14px 35px #69a8b314}.menu-item{border-color:#d9eef1}.menu-item span{color:#d86f92}.menu-cta{background:#bce7ed;color:#3d737d;border:1px solid #efabc0;border-radius:36px 8px 36px 8px}.menu-cta p{color:#678d95}.menu-cta a{background:linear-gradient(135deg,#ef9db6,#d97999);color:#fff}.menu-footer{background:#78bac6;color:#fff}
+@media(max-width:760px){.menu-logo img{width:74px;height:62px}}
+
+/* Balanced logo palette */
+:root{--plum:#8cced8;--dark:#5c9d9e;--pink:#eba0b7;--cream:#eefafd;--paper:#fff;--gold:#e5ad54;--muted:#719798}
+body{background:#f3fbfc;color:#477d7e}.menu-order{border:1px solid #e5ad54;background:linear-gradient(135deg,#f0b3c5,#df86a5)}.menu-hero:after{background:linear-gradient(90deg,#4f8587dc,#79b4b5a3 65%,#c7edf13d)}.kicker{color:#f1c36e}
+.menu-tabs{background:linear-gradient(90deg,#91d0da,#6faeae)}.menu-tabs a{border-color:#f2c777}.menu-tabs a.active,.menu-tabs a:hover{color:#578f90}
+.menu-heading h2,.menu-group h3,.menu-item h4{color:#5c9d9e}.menu-group{border-top-color:#eba0b7;box-shadow:0 14px 35px #66a4a516}.menu-group:nth-child(even){border-top-color:#6faeae}.menu-item span{color:#c68d32}.menu-cta{background:linear-gradient(135deg,#d8f2f5,#f7d3de);border-color:#e5ad54}.menu-cta a{border:1px solid #e5ad54;background:linear-gradient(135deg,#f0b3c5,#df86a5)}.menu-footer{background:#69a7a8}.menu-footer span:last-child{color:#ffe3a7}
+
+/* Neutral readability layer; never tint the food photography */
+.menu-hero:after{background:linear-gradient(90deg,rgba(18,22,22,.78),rgba(18,22,22,.38) 62%,rgba(18,22,22,0))}
